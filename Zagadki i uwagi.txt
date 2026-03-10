@@ -1,0 +1,17 @@
+
+
+Uwagi:
+Nieuwzględnione 3 znane mi międzypaństwowe skróty, przez które można przejść / przejechać suchą stopą / oponą:
+Dania - Szwecja
+Malezja - Singapur
+Wielka Brytania - Francja
+
+Granice jednostronne (na grafie jednak dwustronne):
+Kuba -> USA
+Australia -> Papua Nowa Gwinea (ale nie wiem gdzie)
+
+Zasady:
+Lista granic została wzięta z wikipedii z całym dobrodziejstwem inwentarza.
+Terytoria autonomiczne, zależne i zamorskie są liczone jako terytorium państwa.
+Oczywiście, że są fuckupy.
+Mosty międzynarodowe nie tworzą granicy lądowej.
